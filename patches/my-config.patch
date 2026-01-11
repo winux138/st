@@ -1,0 +1,13 @@
+diff --git i/config.def.h w/config.def.h
+index 2cd740a..057f9d1 100644
+--- i/config.def.h
++++ w/config.def.h
+@@ -5,7 +5,7 @@
+  *
+  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
+  */
+-static char *font = "Liberation Mono:pixelsize=12:antialias=true:autohint=true";
++static char *font = "Iosevka Nerd Font:pixelsize=16:antialias=true:autohint=true";
+ static int borderpx = 2;
+ 
+ /*
